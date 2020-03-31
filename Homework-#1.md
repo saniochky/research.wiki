@@ -25,7 +25,7 @@
 #  Приклад використання вказаного API
 Нам потрібно отримати таблицю з цінами компаній Apple (AAPL) та Microsoft (MSFT) між 2016-01-01 і 2016-12-31
 Бібліотека Quandl дозволяє реалізувати таку потребу всього написавши декілька рядків коду
-`import quandl  # importing library
+```import quandl  # importing library
 
 
 quandl.ApiConfig.api_key = "cxCB9MUriHyczSza-CBe"  # setting our API key
@@ -42,7 +42,7 @@ data = quandl.get_table(  # getting data and making a table for those we need
 )
 
 print(data)  # printing data
-`
+```
 # Вимоги на систему
 ## Спонсор проекту
 Дубас Олександр
