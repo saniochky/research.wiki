@@ -27,7 +27,8 @@
 
 Бібліотека Quandl дозволяє реалізувати таку потребу всього написавши декілька рядків коду:
 
-```import quandl  # importing library
+```
+import quandl  # importing library
 
 
 quandl.ApiConfig.api_key = "cxCB9MUriHyczSza-CBe"  # setting our API key
