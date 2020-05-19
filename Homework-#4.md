@@ -5,3 +5,7 @@
 
 ІСК в Україні в 1998 році становив 28, а у 2018 році - 32
 
+![](https://raw.githubusercontent.com/saniochky/research/master/CPI1998.png)
+
+![](https://raw.githubusercontent.com/saniochky/research/master/CPI2018.png)
+
