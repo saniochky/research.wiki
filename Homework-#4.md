@@ -17,11 +17,12 @@
 
 Індекс хабарництва (% подарункових чи неофіційних платежів під час публічних операцій)
 
-
+![](https://raw.githubusercontent.com/saniochky/research/master/Bribery2013.png)
 
 Відсоток фірм, які обирають корупцію як свою найбільшу перешкоду
 
-
+https://raw.githubusercontent.com/saniochky/research/master/obstacle2013.png
 
 Вартість подарунка, який передбачається щоб забезпечити державний контракт (% від вартості контракту)
 
+![](https://raw.githubusercontent.com/saniochky/research/master/contract2013.png)
